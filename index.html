@@ -400,7 +400,7 @@ footer .btn-amber{margin-top:22px}
     <div class="wrap stats" role="list">
       <div class="stat" role="listitem"><strong>1,500</strong><span>graduates complete a Skills Track</span></div>
       <div class="stat" role="listitem"><strong>60%</strong><span>of completers in work or paid training within six months</span></div>
-      <div class="stat" role="listitem"><strong>40</strong><span>graduate ventures launched</span></div>
+      <div class="stat" role="listitem"><strong>20</strong><span>graduate ventures launched</span></div>
       <div class="stat" role="listitem"><strong>300</strong><span>active volunteer mentors and helpers</span></div>
       <p class="stats-cap">Targets for the end of 2029, from Group 4's strategic plan.</p>
     </div>
@@ -514,7 +514,7 @@ footer .btn-amber{margin-top:22px}
           <div><dt>Who</dt><dd>Graduates with a business idea, from any Skills Track or applying directly</dd></div>
           <div><dt>Format</dt><dd>10 weeks of evening workshops, twice a week, in cohorts of 15; then six months of mentoring</dd></div>
           <div><dt>Where</dt><dd>Partner innovation spaces in Al Khobar and Dammam; online for other cities</dd></div>
-          <div><dt>Target</dt><dd>150 founders trained and 40 ventures launched by the end of 2029</dd></div>
+          <div><dt>Target</dt><dd>150 founders trained, 40 pitching to a funder and 20 ventures launched by the end of 2029</dd></div>
           <div><dt>2027 budget</dt><dd>SAR 100,000</dd></div>
         </dl>
       </div>
@@ -561,7 +561,7 @@ footer .btn-amber{margin-top:22px}
     <div class="goals" data-stagger>
       <div class="goal"><b>Goal 1</b><h3>Close the skills gap</h3><p>1,500 graduates complete a Masar Skills Track by the end of 2029.</p></div>
       <div class="goal"><b>Goal 2</b><h3>Open the door</h3><p>60% of completers in work or paid training within six months by 2029, backed by 40 employer partners.</p></div>
-      <div class="goal"><b>Goal 3</b><h3>Shape the workforce</h3><p>150 graduates complete the entrepreneurship track and 40 ventures launch by 2029.</p></div>
+      <div class="goal"><b>Goal 3</b><h3>Shape the workforce</h3><p>150 graduates complete the entrepreneurship track, 40 pitch to a funder, and 20 ventures launch by 2029.</p></div>
     </div>
 
     <div class="year-bar reveal">
@@ -580,7 +580,7 @@ footer .btn-amber{margin-top:22px}
       <div class="metrics" data-stagger>
         <div class="metric" data-m="completers"><p class="m-label">Graduates who complete a Skills Track that year</p><p class="m-val" data-v>300</p><div class="m-bar"><i style="transform:scaleX(.2)"></i></div><p class="m-sub" data-s>300 in total since launch</p></div>
         <div class="metric" data-m="placement"><p class="m-label">Completers in work or paid training within six months</p><p class="m-val" data-v>50%</p><div class="m-bar"><i style="transform:scaleX(.5)"></i></div><p class="m-sub" data-s>Jobs and paid training reported separately</p></div>
-        <div class="metric" data-m="ventures"><p class="m-label">Graduate ventures launched since 2027</p><p class="m-val" data-v>10</p><div class="m-bar"><i style="transform:scaleX(.25)"></i></div><p class="m-sub" data-s>30 founders trained so far</p></div>
+        <div class="metric" data-m="ventures"><p class="m-label">Graduate ventures launched since 2027</p><p class="m-val" data-v>3</p><div class="m-bar"><i style="transform:scaleX(.15)"></i></div><p class="m-sub" data-s>30 founders trained, 5 pitched to a funder</p></div>
         <div class="metric" data-m="partners"><p class="m-label">Employer partners</p><p class="m-val" data-v>15</p><div class="m-bar"><i style="transform:scaleX(.375)"></i></div><p class="m-sub" data-s>Every partner interviews graduates from each intake</p></div>
         <div class="metric" data-m="volunteers"><p class="m-label">Active volunteers</p><p class="m-val" data-v>100</p><div class="m-bar"><i style="transform:scaleX(.333)"></i></div><p class="m-sub" data-s>Including 52 career mentors</p></div>
         <div class="metric" data-m="budget"><p class="m-label">Spending budget</p><p class="m-val" data-v>SAR 1.2M</p><div class="m-bar"><i style="transform:scaleX(.5)"></i></div><p class="m-sub" data-s>SAR 3,000 per graduate who completes a track</p></div>
@@ -862,19 +862,19 @@ footer .btn-amber{margin-top:22px}
   const fmt = n => n.toLocaleString('en-US');
   const PLAN = {
     2027: { completers: ['300', '300 in total since launch', 300 / 1500], placement: ['50%', 'Jobs and paid training reported separately', .5],
-            ventures: ['10', '30 founders trained so far', 10 / 40], partners: ['15', 'Every partner interviews graduates from each intake', 15 / 40],
+            ventures: ['3', '30 founders trained, 5 pitched to a funder', 3 / 20], partners: ['15', 'Every partner interviews graduates from each intake', 15 / 40],
             volunteers: ['100', 'Including 52 career mentors', 100 / 300], budget: ['SAR 1.2M', 'SAR 3,000 per graduate who completes a track', 1.2 / 2.4],
             spend: [900000, 144000, 156000], raise: [420000, 420000, 265000, 95000],
             spendNote: 'The programme share rises each year as fixed costs are shared across more cohorts.',
             raiseNote: 'No source above 35% of revenue, and no single company above 10%.' },
     2028: { completers: ['500', '800 in total since launch', 800 / 1500], placement: ['55%', 'Jobs and paid training reported separately', .55],
-            ventures: ['25', '80 founders trained so far', 25 / 40], partners: ['30', 'Every partner interviews graduates from each intake', 30 / 40],
+            ventures: ['10', '80 founders trained, 20 pitched to a funder', 10 / 20], partners: ['30', 'Every partner interviews graduates from each intake', 30 / 40],
             volunteers: ['200', 'Including 60 career mentors', 200 / 300], budget: ['SAR 1.8M', 'SAR 2,808 per graduate who completes a track', 1.8 / 2.4],
             spend: [1404000, 198000, 198000], raise: [700000, 600000, 460000, 240000],
             spendNote: 'The programme share rises each year as fixed costs are shared across more cohorts.',
             raiseNote: 'SAR 200,000 more than the budget goes into a reserve.' },
     2029: { completers: ['700', '1,500 in total since launch', 1], placement: ['60%', 'Jobs and paid training reported separately', .6],
-            ventures: ['40', '150 founders trained so far', 1], partners: ['40', 'Every partner interviews graduates from each intake', 1],
+            ventures: ['20', '150 founders trained, 40 pitched to a funder', 1], partners: ['40', 'Every partner interviews graduates from each intake', 1],
             volunteers: ['300', 'Including 82 career mentors', 1], budget: ['SAR 2.4M', 'SAR 2,743 per graduate who completes a track', 1],
             spend: [1920000, 240000, 240000], raise: [980000, 700000, 700000, 420000],
             spendNote: 'The programme share rises each year as fixed costs are shared across more cohorts.',
